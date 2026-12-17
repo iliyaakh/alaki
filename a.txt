@@ -1,0 +1,3 @@
+this is first line of a.txt
+this is second line 
+iliya here
